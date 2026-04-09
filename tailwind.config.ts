@@ -1,0 +1,77 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  darkMode: "class",
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        // === Stitch DESIGN.md tokens ===
+        primary: "#346478",
+        "surface-dim": "#cfd9ff",
+        "on-surface": "#0e1a39",
+        background: "#faf8ff",
+        "primary-fixed": "#bce9ff",
+        tertiary: "#625e59",
+        "on-secondary-fixed": "#1e1636",
+        "secondary-fixed-dim": "#cdc0ea",
+        "on-primary": "#ffffff",
+        outline: "#74777f",
+        "inverse-on-surface": "#eef0ff",
+        "on-tertiary-fixed-variant": "#4a4642",
+        "surface-container-lowest": "#ffffff",
+        "primary-fixed-dim": "#9ecde4",
+        "surface-tint": "#346478",
+        "inverse-primary": "#9ecde4",
+        "secondary-container": "#e0d4fe",
+        "inverse-surface": "#242f4f",
+        "primary-container": "#7dacc2",
+        "secondary-fixed": "#e8ddff",
+        "tertiary-fixed-dim": "#ccc5c0",
+        "on-primary-container": "#064153",
+        "on-background": "#0e1a39",
+        "on-secondary": "#ffffff",
+        "on-tertiary-container": "#3f3b37",
+        "on-primary-fixed": "#001f29",
+        "on-secondary-container": "#635a7e",
+        "surface-container-low": "#f2f3ff",
+        surface: "#faf8ff",
+        "on-primary-fixed-variant": "#194c5f",
+        "on-secondary-fixed-variant": "#4a4264",
+        "on-tertiary-fixed": "#1e1b18",
+        "on-tertiary": "#ffffff",
+        "tertiary-fixed": "#e9e1db",
+        "surface-container-highest": "#dbe1ff",
+        "surface-bright": "#faf8ff",
+        "tertiary-container": "#aba5a0",
+        "surface-container-high": "#e3e7ff",
+        "surface-container": "#eaedff",
+        "surface-variant": "#dbe1ff",
+        secondary: "#63597d",
+        "outline-variant": "#c3c6cf",
+        "on-surface-variant": "#43474e",
+      },
+      borderRadius: {
+        DEFAULT: "0.25rem",
+        lg: "0.5rem",
+        xl: "0.75rem",
+        full: "9999px",
+      },
+      fontFamily: {
+        headline: ["Noto Serif SC", "Noto Serif", "serif"],
+        body: ["Inter", "Noto Sans SC", "sans-serif"],
+        label: ["Inter", "sans-serif"],
+      },
+      boxShadow: {
+        glow: "0 0 1rem #bce9ff",
+        ambient: "0 24px 60px rgba(138, 167, 214, 0.1)",
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;

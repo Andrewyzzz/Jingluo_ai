@@ -1,0 +1,137 @@
+[
+  {
+    "id": "claude-basic-account",
+    "slug": "claude-basic-account",
+    "name": "Claude 基础款独享成品账户",
+    "category": "Claude",
+    "subcategory": "独享账号",
+    "price": 15,
+    "specBadge": "入门体验",
+    "tagline": "低成本体验 Claude Sonnet 4.6 强大模型能力的入门级独立账号。",
+    "description": "为您提供开箱即用的独享 Claude 基础账户，可直接体验最新的 Sonnet 4.6 模型，享有基础使用额度（5–8 小时重置）。虽不支持 Claude Code，但非常适合轻度体验与尝鲜用户。本商品享有 30 天售后保障，期间如遇问题可按剩余时长比例退款，让您无忧购买。",
+    "highlights": [
+      "Sonnet 4.6 模型完整体验",
+      "5–8 小时基础额度重置",
+      "30 天按比例退款保障"
+    ]
+  },
+  {
+    "id": "claude-pro-account",
+    "slug": "claude-pro-account",
+    "name": "Claude Pro 独享成品账户",
+    "category": "Claude",
+    "subcategory": "独享账号",
+    "price": 156,
+    "specBadge": "5× 算力",
+    "tagline": "一站式解锁双顶级模型与 Claude Code，算力提升 5 倍的进阶之选。",
+    "description": "直接为您交付已开通 Pro 权限的独享独立账户，不仅支持 Sonnet 4.6 与 Opus 4.6 旗舰双模型，使用量更提升至基础版的 5 倍。全面支持 Claude Code 开发工具，随单附赠《Claude Code 安装指南》助您快速上手。本商品支持 30 天无忧售后按比例退款服务。",
+    "highlights": [
+      "Sonnet 4.6 + Opus 4.6 双旗舰模型",
+      "基础版 5 倍使用额度",
+      "支持 Claude Code 开发工具",
+      "附赠《Claude Code 安装指南》"
+    ]
+  },
+  {
+    "id": "claude-pro-subscribe",
+    "slug": "claude-pro-subscribe",
+    "name": "Claude Pro 个人代订阅服务",
+    "category": "Claude",
+    "subcategory": "代订阅",
+    "price": 145,
+    "specBadge": "5× 算力",
+    "tagline": "在您的自有账号上平滑升级 Pro 计划，畅享高级模型与 5 倍提速额度。",
+    "description": "为您的现有个人账户提供安全、快捷的 Pro 会员代充服务。升级后即可解锁 Sonnet 4.6、Opus 4.6 及 Claude Code 完整功能，享受基础版 5 倍的稳定使用量。全程提供 30 天质保服务，售后无忧，按比例退款保障您的权益。",
+    "highlights": [
+      "您的自有账号直接升级",
+      "Sonnet 4.6 + Opus 4.6 双模型",
+      "Claude Code 完整功能",
+      "30 天按比例退款保障"
+    ]
+  },
+  {
+    "id": "claude-max5x-account",
+    "slug": "claude-max5x-account",
+    "name": "Claude Max 5x 独享成品账户（含资料包）",
+    "category": "Claude",
+    "subcategory": "独享账号",
+    "price": 799,
+    "specBadge": "25× 算力",
+    "tagline": "高达基础版 25 倍海量额度的超强算力账号，附赠全套实战上手秘籍。",
+    "description": "专为高频重度用户与开发者打造，交付即用的 Max 5x 顶配独立账号。尊享基础版 25 倍庞大调用额度与双顶级模型，完美支持 Claude Code。随单超值附赠《Claude 入门级使用说明书》、《Claude Code 安装指南》及《使用攻略》，并配以完整的 30 天安心售后退款保障。",
+    "highlights": [
+      "基础版 25 倍调用额度",
+      "Sonnet 4.6 + Opus 4.6 双旗舰",
+      "完美支持 Claude Code",
+      "附赠《使用说明书》《安装指南》《使用攻略》"
+    ]
+  },
+  {
+    "id": "claude-max5x-subscribe",
+    "slug": "claude-max5x-subscribe",
+    "name": "Claude Max 5x 个人代订阅服务",
+    "category": "Claude",
+    "subcategory": "代订阅",
+    "price": 788,
+    "specBadge": "25× 算力",
+    "tagline": "为自有账号注入 25 倍超大杯算力，深度开发者与团队的高效引擎。",
+    "description": "在您自己的账号基础上代开 Max 5x 旗舰服务，瞬间解锁高达基础计划 25 倍的使用限额。无缝支持 Sonnet 4.6、Opus 4.6 联合运算及 Claude Code 开发环境，为您的大工作量保驾护航。包含 30 天售后保障，按比例退款机制让交易更透明。",
+    "highlights": [
+      "您的自有账号直接升级",
+      "基础版 25 倍使用限额",
+      "Claude Code 开发环境无缝支持",
+      "30 天按比例退款"
+    ]
+  },
+  {
+    "id": "claude-max20x-account",
+    "slug": "claude-max20x-account",
+    "name": "Claude Max 20x 独享成品账户（标准版）",
+    "category": "Claude",
+    "subcategory": "独享账号",
+    "price": 1540,
+    "specBadge": "100× 算力",
+    "tagline": "百倍额度极致释放，突破一切算力瓶颈的企业级独享账号。",
+    "description": "为您交付拥有基础版 100 倍惊人使用量天花板的 Max 20x 独享账户。您可尽情挥洒 Opus 4.6 与 Sonnet 4.6 的强大性能，深度赋能复杂代码生成与自动化流程，完美驾驭 Claude Code。所有业务严格执行 30 天售后期按比例退款承诺。",
+    "highlights": [
+      "基础版 100 倍使用量天花板",
+      "Opus 4.6 + Sonnet 4.6 旗舰双模型",
+      "完美驾驭 Claude Code",
+      "30 天按比例退款保障"
+    ]
+  },
+  {
+    "id": "claude-max20x-subscribe",
+    "slug": "claude-max20x-subscribe",
+    "name": "Claude Max 20x 个人代订阅服务",
+    "category": "Claude",
+    "subcategory": "代订阅",
+    "price": 1530,
+    "specBadge": "100× 算力",
+    "tagline": "私人账号满血进化，尊享 100 倍百无禁忌的终极使用体验。",
+    "description": "为您的私人账户代办规格最高的 Max 20x 订阅计划。开通后不仅囊括最强模型阵容与 Claude Code 权限，更直接赋予您基础版 100 倍的极致调用量，满足任何严苛的生产力需求。辅以长达 30 天的按比例退款售后保障，为您规避风险。",
+    "highlights": [
+      "您的自有账号代开顶级订阅",
+      "基础版 100 倍极致调用量",
+      "最强模型 + Claude Code 全权限",
+      "30 天按比例退款"
+    ]
+  },
+  {
+    "id": "claude-max20x-vip",
+    "slug": "claude-max20x-vip",
+    "name": "Claude Max 20x 独享成品账户（尊享技术支援版）",
+    "category": "Claude",
+    "subcategory": "独享账号",
+    "price": 1888,
+    "specBadge": "VIP · 100×",
+    "tagline": "百倍顶配额度叠加全套教程与 1V1 专属技术支持的 VIP 终极方案。",
+    "description": "直接提供满配 Max 20x 算力规格的顶级独享账号，不仅拥有 100 倍额度与全功能（含 Claude Code）权限，更配备最奢华的服务组合。您将获得全套从入门到实战的独家教程说明书，并配置专属微信客服随时待命，为您提供一对一的技术问题支援。配合 30 天无忧按比例退款质保，为您的高端开发体验保驾护航。",
+    "highlights": [
+      "满配 Max 20x · 100 倍额度",
+      "全套独家教程说明书",
+      "1V1 专属微信技术支援",
+      "30 天按比例退款质保"
+    ]
+  }
+]
